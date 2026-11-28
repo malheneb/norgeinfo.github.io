@@ -12,7 +12,7 @@ hide:
 - [Інформація про навчання в Норвегії (Study in Norway)](https://studyinnorway.no/) <small>(англійською)</small>
 - [Перелік державних університетів та університетських коледжів (regjeringen.no)](https://www.regjeringen.no/en/dep/kd/organisation/kunnskapsdepartementets-etater-og-virksomheter/Subordinate-agencies-2/state-run-universities-and-university-co/id434505/) <small>(англійською)</small>
 - [Огляд освіти та професій у Норвегії (utdanning.no)](https://utdanning.no/) <small>(норвезькою)</small> 
-- [Біженці з України мають право на кредити та гранти (Lånekassen)](https://lanekassen.no/en-US/presse-og-samfunnskontakt/nyheter/refugees-from-ukraine-eligible-for-loans-and-grants/) <small>(англійською)</small>
+- [Кредити та гранти на навчання (Lånekassen)](https://lanekassen.no/) <small>(норвезькою/англійською)</small>. Біженці з колективним захистом мають такі самі права на кредити та гранти, як і особи з притулком, якщо вони мають місце на навчальній програмі, що дає право на підтримку ([новина Lånekassen від 2022 року](https://lanekassen.no/en-US/presse-og-samfunnskontakt/nyheter/refugees-from-ukraine-eligible-for-loans-and-grants/); строки подачі заяв у ній застаріли).
 
 ## Інше
 
